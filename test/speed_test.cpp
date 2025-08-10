@@ -157,7 +157,7 @@ namespace
 
 //--------------------------------------------------------------------------------------//
 
-int cpp_main(int argc, char* argv[])
+int cpp_main(int argc, const char** argv)
 {
   process_command_line(argc, argv);
 

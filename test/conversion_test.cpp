@@ -329,7 +329,7 @@ namespace
 
 //--------------------------------------------------------------------------------------//
 
-int cpp_main(int, char * [])
+int cpp_main(int, const char**)
 {
   if( be::order::native == be::order::little )
   {

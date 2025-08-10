@@ -809,7 +809,7 @@ namespace
 
 //  main  ------------------------------------------------------------------------------//
 
-int cpp_main( int argc, char * argv[] )
+int cpp_main(int argc, const char** argv)
 {
   cout << "Usage: "
        << argv[0] << " [#],\n where # specifies iteration count\n"

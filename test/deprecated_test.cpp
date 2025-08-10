@@ -148,7 +148,7 @@ namespace
 
    //--------------------------------------------------------------------------------------//
 
-int cpp_main(int, char *[])
+int cpp_main(int, const char**)
 {
   cout << "byte swap intrinsics: " BOOST_ENDIAN_INTRINSIC_MSG << endl;
 

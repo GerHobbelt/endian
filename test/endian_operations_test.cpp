@@ -365,7 +365,7 @@ void f_big_int32_ut(be::big_int32_t) {}
 
 //  main  ------------------------------------------------------------------------------//
 
-int cpp_main(int, char * [])
+int cpp_main(int, const char**)
 {
   //  make sure some simple things work
 
